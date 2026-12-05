@@ -24,7 +24,7 @@ If you or someone you know is interested in the program, [sign up here](https://
 ### Currently organizing
 
 - Warwick's [Micro Theory Work in Progress seminar series](https://warwick.ac.uk/fac/soc/economics/seminars/workshops/micro-theory-work-in-progress/)
-- [15th Warwick Economics PhD Conference](https://warwick.ac.uk/fac/soc/economics/research/phd-conference-2027/) [[apply](https://warwick.ac.uk/fac/soc/economics/research/phd-conference-2027/registration/) / [call for papers](/files/15th%20Warwick%20Economics%20PhD%20Conference%20%E2%80%93%20Call%20for%20Papers.pdf)]
+- [15th Warwick Economics PhD Conference](https://warwick.ac.uk/fac/soc/economics/research/phd-conference-2027/) [[apply](https://warwick.ac.uk/fac/soc/economics/research/phd-conference-2027/registration/) / [call for papers](/files/15th%20Warwick%20Economics%20PhD%20Conference%20%E2%80%93%20Call%20for%20Papers.pdf.pdf)]
 
 ---
 
