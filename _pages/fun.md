@@ -189,6 +189,10 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
           <p>“Few people are capable of expressing with equanimity opinions which differ from the prejudices of their social environment. Most people are even incapable of forming such opinions.”</p>
           <footer>— Einstein</footer>
         </blockquote>
+        <blockquote class="quote-item">
+          <p>“Aristotle said that some people were only fit to be slaves. I do not contradict him. But I reject slavery because I see No men fit to be masters!”</p>
+          <footer>— C. S. Lewis</footer>
+        </blockquote>
     </div>
 
     <div id="long-quotes" class="quotes-grid quotes-long-list" hidden>
