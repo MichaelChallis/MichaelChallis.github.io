@@ -1,30 +1,37 @@
 ---
-layout: archive
-
-title: "Miscellaneous"
+layout: academic
+title: Miscellaneous
 permalink: /fun/
-author_profile: true
 ---
 
-Here are a few miscellaneous things that I have made, find interesting, etc. The order the blocks appear in is randomized, so when you refresh the page, something different may appear first! If you would like to randomize it yourself without having to refresh the page, just press this button: <button type="button" id="fun-randomize" class="btn btn--primary fun-page-button fun-page-button--randomize fun-randomize-button">Randomize</button>
+<nav aria-label="On this page">
+  <a href="#economist-quiz-panel">Economist quiz</a>
+  <a href="#genealogy-panel">Academic genealogy</a>
+  <a href="#sue-challis-panel">Trampolining</a>
+  <a href="#quotes-panel">Quotes</a>
+  <a href="#cool-stuff-panel">Cool stuff</a>
+  <a href="#presentation-map">Presentation map</a>
+  <a href="#swimming">Swimming</a>
+</nav>
 
 <div id="fun-panels">
   <div id="economist-quiz-panel" class="fun-panel economist-quiz-card">
-    <h3>What Type of Economist Should I Be?</h3>
+    <h2>What Type of Economist Should I Be?</h2>
     <p>
       Many of my non-economist friends have heard me talk about "applied-micro economists" or "development economists" and asked me: "What type of economist would I be?" This (very silly) BuzzFeed-style quiz is the culmination of these conversations.
     </p>
-    <a class="btn btn--primary fun-page-button" href="/economist-quiz/">Take the quiz</a>
+    <a href="/economist-quiz/">Take the quiz</a>
   </div>
 
   <div id="genealogy-panel" class="fun-panel genealogy-card">
+    <h2>Academic genealogy</h2>
     <p>
       The <a href="https://www.mathgenealogy.org/" target="_blank" rel="noopener">Mathematics Genealogy Project</a>
       tracks advisor-student relationships in mathematics and related fields, making it possible to trace academic lineages across generations.
       <a href="https://www.mathgenealogy.org/id.php?id=236370" target="_blank" rel="noopener">Herakles M. Polemarchakis</a> is my supervisor, and through him I have many famous academic ancestors.
     </p>
     <p>
-      The rotating panel below highlights some of the people connected to my mathematical genealogy.
+      Use the links below to explore my academic family tree.
     </p>
 
     <div class="genealogy-rotator" id="genealogy-rotator" aria-live="polite">
@@ -33,21 +40,21 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
         <h3 id="genealogy-name"></h3>
         <p id="genealogy-bio"></p>
         <div class="genealogy-links">
-          <a id="genealogy-link" class="btn btn--primary fun-page-button" target="_blank" rel="noopener">Math Genealogy</a>
-          <a id="wiki-link" class="btn btn--primary fun-page-button" target="_blank" rel="noopener">Wikipedia</a>
+          <a id="genealogy-link" target="_blank" rel="noopener">Math Genealogy</a>
+          <a id="wiki-link" target="_blank" rel="noopener">Wikipedia</a>
         </div>
       </div>
     </div>
 
     <div class="genealogy-controls" aria-label="Genealogy navigation controls">
-      <button type="button" id="genealogy-prev" class="btn btn--primary fun-page-button">← Previous</button>
+      <button type="button" id="genealogy-prev">← Previous</button>
       <span id="genealogy-index"></span>
-      <button type="button" id="genealogy-next" class="btn btn--primary fun-page-button">Next →</button>
+      <button type="button" id="genealogy-next">Next →</button>
     </div>
   </div>
 
   <div id="sue-challis-panel" class="fun-panel sue-challis-card">
-    <h3>My mother, Sue Challis (née Shotton)</h3>
+    <h2>My mother, Sue Challis (née Shotton)</h2>
     <p>
       My mother, Sue Challis (née Shotton), was a professional trampolinist.
       According to AinsworthSports, she had two careers, each worthy of being in the top 50 greatest female trampoline athletes of all time.
@@ -62,27 +69,27 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
       <li>Triple gold medalist at the 1984 Trampoline Gymnastics World Championships (individual, synchro, and team).</li>
     </ul>
     <div class="sue-challis-links">
-      <a class="btn btn--primary fun-page-button"
+      <a
          href="https://ainsworthsports.com/womens_trampoline_athlete_rankings_all_time_1_to_1000.htm"
          target="_blank" rel="noopener">AinsworthSports rankings</a>
-      <a class="btn btn--primary fun-page-button"
+      <a
          href="https://intersportstats.com/athletes/3000420493"
          target="_blank" rel="noopener">Competition results</a>
-      <a class="btn btn--primary fun-page-button"
+      <a
          href="https://www.lboro.ac.uk/sport/loughborough-sport/hall-of-fame/"
          target="_blank" rel="noopener">Loughborough Hall of Fame</a>
     </div>
   </div>
 
   <div id="quotes-panel" class="fun-panel quotes-card">
-    <h3>An assortment of quotes</h3>
+    <h2>An assortment of quotes</h2>
     <p class="quotes-intro">
       A collection about curiosity, play, and interesting questions—and how usefulness sometimes arrives later.
     </p>
 
     <div class="quotes-controls" aria-label="Quote display controls">
-      <button type="button" id="quotes-show-all" class="btn btn--primary fun-page-button" aria-pressed="false">Show all</button>
-      <button type="button" id="quotes-show-long" class="btn btn--primary fun-page-button" aria-expanded="false" aria-controls="long-quotes">see some longer quotes</button>
+      <button type="button" id="quotes-show-all" aria-pressed="false">Show all</button>
+      <button type="button" id="quotes-show-long" aria-expanded="false" aria-controls="long-quotes">see some longer quotes</button>
     </div>
 
     <div id="short-quotes" class="quotes-grid" aria-live="polite">
@@ -258,55 +265,15 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
     </div>
   </div>
 
-  <div id="cool-stuff-panel" class="fun-panel fun-pdf-card">
-    <div class="fun-pdf-header">
-      <a class="btn btn--primary fun-page-button" href="/files/Cool_Stuff.pdf" target="_blank" rel="noopener">Open PDF in New Tab</a>
-    </div>
-
-    <iframe
-      class="fun-pdf-frame"
-      src="/files/Cool_Stuff.pdf#view=FitH"
-      title="Cool Stuff PDF"
-      loading="lazy">
-    </iframe>
+  <div id="cool-stuff-panel" class="fun-panel">
+    <h2>Cool stuff</h2>
+    <a href="/files/Cool_Stuff.pdf">Read the collection (PDF)</a>
   </div>
 </div>
 
-<script>
-  (function () {
-    function randomizeFunPanelOrder(forceChange) {
-      const container = document.getElementById("fun-panels");
+{% include presentation-map.html %}
 
-      if (!container) return;
-
-      const panels = Array.from(container.querySelectorAll(".fun-panel"));
-
-      for (let i = panels.length - 1; i > 0; i--) {
-        const randomIndex = Math.floor(Math.random() * (i + 1));
-        [panels[i], panels[randomIndex]] = [panels[randomIndex], panels[i]];
-      }
-
-      panels.forEach((panel) => container.appendChild(panel));
-    }
-
-    function initializeFunPanelRandomizer() {
-      const randomizeButton = document.getElementById("fun-randomize");
-
-      randomizeFunPanelOrder();
-
-      if (randomizeButton) {
-        randomizeButton.addEventListener("click", randomizeFunPanelOrder);
-      }
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", initializeFunPanelRandomizer, { once: true });
-    } else {
-      initializeFunPanelRandomizer();
-    }
-  })();
-</script>
-
+{% include swimming.md %}
 
 <script>
   (function () {
@@ -318,8 +285,6 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
     if (!shortQuotes || !longQuotes || !showAllButton || !showLongButton) return;
 
     const quotes = Array.from(shortQuotes.querySelectorAll(".quote-item"));
-    const ROTATION_INTERVAL_MS = 60000;
-    let currentQuote = 0;
     let showingAll = false;
     let showingLongQuotes = false;
 
@@ -331,7 +296,7 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
 
     function renderQuotes() {
       quotes.forEach((quote, index) => {
-        quote.hidden = !showingAll && index !== currentQuote;
+        quote.hidden = !showingAll && index !== 0;
       });
     }
 
@@ -361,10 +326,6 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
 
     renderQuotes();
     renderLongQuotes();
-    setInterval(function () {
-      currentQuote = (currentQuote + 1) % quotes.length;
-      if (!showingAll) renderQuotes();
-    }, ROTATION_INTERVAL_MS);
   })();
 </script>
 
@@ -468,11 +429,6 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
     const nextBtn = document.getElementById("genealogy-next");
 
     let currentIndex = 0;
-    let rotateTimer;
-    const ROTATION_INTERVAL_MS = 8500;
-    const EXIT_TRANSITION_MS = 450;
-    const ENTER_TRANSITION_MS = 900;
-
     function renderCard(index) {
       const person = relatives[index];
       nameEl.textContent = person.name;
@@ -486,390 +442,11 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
 
     function showNext(step) {
       currentIndex = (currentIndex + step + relatives.length) % relatives.length;
-      const rotatorEl = document.getElementById("genealogy-rotator");
-      const direction = step >= 0 ? "next" : "prev";
-      rotatorEl.dataset.direction = direction;
-      rotatorEl.classList.add("is-exiting");
-
-      setTimeout(() => {
-        renderCard(currentIndex);
-        rotatorEl.classList.remove("is-exiting");
-        rotatorEl.classList.add("is-entering");
-      }, EXIT_TRANSITION_MS);
-
-      setTimeout(() => {
-        rotatorEl.classList.remove("is-entering");
-      }, ENTER_TRANSITION_MS);
+      renderCard(currentIndex);
     }
 
-    function restartRotation() {
-      clearInterval(rotateTimer);
-      rotateTimer = setInterval(() => showNext(1), ROTATION_INTERVAL_MS);
-    }
-
-    prevBtn.addEventListener("click", function () {
-      showNext(-1);
-      restartRotation();
-    });
-
-    nextBtn.addEventListener("click", function () {
-      showNext(1);
-      restartRotation();
-    });
-
+    prevBtn.addEventListener("click", () => showNext(-1));
+    nextBtn.addEventListener("click", () => showNext(1));
     renderCard(currentIndex);
-    restartRotation();
   })();
 </script>
-
-<style>
-  .fun-page-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.35rem;
-    border: 1px solid rgba(99, 102, 241, 0.32) !important;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #4f46e5, #2b8aa0);
-    background-color: #4f46e5;
-    color: #ffffff !important;
-    font-weight: 800;
-    letter-spacing: 0.01em;
-    text-decoration: none;
-    box-shadow: 0 10px 22px rgba(79, 70, 229, 0.2);
-    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
-  }
-
-  .fun-page-button:hover,
-  .fun-page-button:focus {
-    border-color: rgba(245, 158, 11, 0.65) !important;
-    background: linear-gradient(135deg, #4338ca, #24778a);
-    background-color: #4338ca;
-    color: #ffffff !important;
-    transform: translateY(-1px);
-    box-shadow: 0 14px 28px rgba(79, 70, 229, 0.26);
-  }
-
-  .fun-page-button:focus-visible,
-  .genealogy-controls button:focus-visible {
-    outline: 3px solid rgba(245, 158, 11, 0.65);
-    outline-offset: 3px;
-  }
-
-
-  .fun-randomize-button {
-    margin: 0.35rem 0 0.85rem;
-    padding-inline: 1.05rem;
-  }
-
-  .fun-randomize-button::before {
-    content: "↻";
-    font-size: 1.05em;
-    line-height: 1;
-  }
-
-  .fun-panel {
-    margin-top: 0.75rem;
-    margin-bottom: 1.2rem;
-    padding: 0.85rem 1.1rem 1.05rem;
-    border: 1px solid rgba(99, 102, 241, 0.28);
-    border-left: 4px solid #6366f1;
-    border-radius: 14px;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(99, 102, 241, 0.08));
-    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
-    color: var(--global-text-color);
-  }
-
-  .fun-panel h3 {
-    margin-top: 0;
-    margin-bottom: 0.65rem;
-  }
-
-  .economist-quiz-card h3 {
-    margin-top: 0;
-  }
-
-  .sue-challis-card p {
-    margin: 0 0 0.8rem;
-    color: var(--global-text-color);
-  }
-
-  .sue-challis-accomplishments {
-    margin: 0 0 0.8rem 1.25rem;
-    color: var(--global-text-color);
-  }
-
-  .sue-challis-accomplishments li {
-    margin-bottom: 0.3rem;
-  }
-
-  .sue-challis-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-
-  .quotes-card .quotes-intro {
-    margin: 0 0 1rem;
-  }
-
-  .quotes-controls {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    margin-bottom: 0.9rem;
-  }
-
-  .quotes-card [hidden] {
-    display: none;
-  }
-
-  .quotes-long-list {
-    margin-top: 0.75rem;
-  }
-
-  .quotes-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-  }
-
-  .quote-item,
-  .quote-long {
-    margin: 0;
-    padding: 0.9rem 1rem;
-    border: 1px solid rgba(99, 102, 241, 0.22);
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.58);
-    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
-    color: var(--global-text-color);
-  }
-
-  .quote-item > p:first-child,
-  .quote-long blockquote p {
-    margin: 0 0 0.55rem;
-    font-size: 1.02rem;
-    line-height: 1.55;
-  }
-
-  .quote-item footer,
-  .quote-long footer {
-    font-size: 0.88rem;
-    line-height: 1.45;
-    opacity: 0.82;
-  }
-
-  .quote-context {
-    margin: 0.7rem 0 0;
-    padding-top: 0.65rem;
-    border-top: 1px solid rgba(99, 102, 241, 0.16);
-    font-size: 0.85rem;
-    line-height: 1.5;
-    opacity: 0.78;
-  }
-
-  .quote-long {
-    grid-column: 1 / -1;
-    padding: 0;
-    overflow: hidden;
-  }
-
-  .quote-anecdote {
-    padding: 0 1rem 1rem;
-  }
-
-  .quote-long summary {
-    padding: 0.9rem 2.4rem 0.9rem 1rem;
-    cursor: pointer;
-    font-weight: 700;
-    color: var(--global-text-color);
-    transition: background-color 0.18s ease, color 0.18s ease;
-  }
-
-  .quote-long summary:hover {
-    background: rgba(99, 102, 241, 0.1);
-  }
-
-  .quote-long summary:focus-visible {
-    outline: 3px solid rgba(245, 158, 11, 0.65);
-    outline-offset: -3px;
-  }
-
-  .quote-long[open] summary {
-    border-bottom: 1px solid rgba(99, 102, 241, 0.18);
-    background: rgba(99, 102, 241, 0.08);
-  }
-
-  .quote-long blockquote {
-    margin: 0;
-    padding: 1rem;
-    border: 0;
-  }
-
-  .genealogy-card p {
-    margin: 0 0 0.8rem;
-    color: var(--global-text-color);
-  }
-
-  .genealogy-rotator {
-    display: grid;
-    grid-template-columns: minmax(110px, 150px) 1fr;
-    gap: 1rem;
-    align-items: center;
-    padding: 1rem;
-    border-radius: 14px;
-    border: 1px solid rgba(99, 102, 241, 0.22);
-    background: linear-gradient(150deg, rgba(255, 255, 255, 0.95), rgba(238, 242, 255, 0.92));
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 10px 24px rgba(15, 23, 42, 0.08);
-    transform-style: preserve-3d;
-    backface-visibility: hidden;
-    transform-origin: center;
-    transition: transform 0.45s ease-in-out, opacity 0.45s ease-in-out;
-  }
-
-  .genealogy-rotator.is-exiting[data-direction="next"] {
-    opacity: 0.82;
-    transform: perspective(1200px) rotateY(-88deg);
-  }
-
-  .genealogy-rotator.is-exiting[data-direction="prev"] {
-    opacity: 0.82;
-    transform: perspective(1200px) rotateY(88deg);
-  }
-
-  .genealogy-rotator.is-entering[data-direction="next"] {
-    opacity: 0.82;
-    transform: perspective(1200px) rotateY(88deg);
-  }
-
-  .genealogy-rotator.is-entering[data-direction="prev"] {
-    opacity: 0.82;
-    transform: perspective(1200px) rotateY(-88deg);
-  }
-
-  #genealogy-photo {
-    width: 100%;
-    max-width: 150px;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 1px solid rgba(30, 41, 59, 0.15);
-    background: #f8fafc;
-    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.18);
-    transition: transform 0.35s ease, filter 0.35s ease;
-  }
-
-  .genealogy-rotator.is-exiting #genealogy-photo,
-  .genealogy-rotator.is-entering #genealogy-photo {
-    transform: scale(0.985);
-    filter: saturate(0.9);
-  }
-
-  .genealogy-rotator-content h3 {
-    margin: 0;
-    font-size: 1.1rem;
-    color: var(--global-text-color);
-  }
-
-  #genealogy-bio {
-    margin: 0.55rem 0 0.7rem;
-    line-height: 1.45;
-    color: var(--global-text-color);
-  }
-
-  .genealogy-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-
-  .genealogy-controls {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.8rem;
-    margin-top: 0.65rem;
-  }
-
-
-  #genealogy-index {
-    min-width: 4rem;
-    text-align: center;
-    font-variant-numeric: tabular-nums;
-    color: var(--global-text-color);
-    font-weight: 600;
-  }
-
-  .fun-pdf-card {
-    margin-top: 0.8rem;
-    border-radius: 14px;
-    padding: 1rem 1.1rem 1.05rem;
-  }
-
-  .fun-pdf-header {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 0.85rem;
-  }
-
-  .fun-pdf-frame {
-    display: block;
-    width: 100%;
-    min-height: 72vh;
-    border: 0;
-    border-radius: 10px;
-    background: #ffffff;
-  }
-
-  @media (max-width: 767px) {
-    .quotes-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .genealogy-rotator {
-      grid-template-columns: 1fr;
-    }
-
-    #genealogy-photo {
-      max-width: 120px;
-    }
-
-    .fun-pdf-frame {
-      min-height: 65vh;
-    }
-  }
-
-
-  html[data-theme="dark"] .fun-panel {
-    border-color: rgba(129, 140, 248, 0.35);
-    background: linear-gradient(145deg, rgba(30, 41, 59, 0.8), rgba(55, 48, 163, 0.35));
-    box-shadow: 0 14px 28px rgba(2, 6, 23, 0.5);
-  }
-
-  html[data-theme="dark"] .genealogy-rotator {
-    border-color: rgba(129, 140, 248, 0.3);
-    background: linear-gradient(155deg, rgba(15, 23, 42, 0.92), rgba(30, 41, 59, 0.95));
-    box-shadow: inset 0 1px 0 rgba(148, 163, 184, 0.18), 0 10px 24px rgba(2, 6, 23, 0.42);
-  }
-
-  html[data-theme="dark"] .quote-item,
-  html[data-theme="dark"] .quote-long {
-    border-color: rgba(129, 140, 248, 0.3);
-    background: rgba(15, 23, 42, 0.48);
-    box-shadow: 0 6px 16px rgba(2, 6, 23, 0.24);
-  }
-
-  html[data-theme="dark"] .quote-context,
-  html[data-theme="dark"] .quote-long[open] summary {
-    border-color: rgba(129, 140, 248, 0.24);
-  }
-
-  html[data-theme="dark"] .quote-long summary:hover,
-  html[data-theme="dark"] .quote-long[open] summary {
-    background: rgba(129, 140, 248, 0.14);
-  }
-
-</style>
