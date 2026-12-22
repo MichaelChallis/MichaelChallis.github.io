@@ -193,6 +193,14 @@ Here are a few miscellaneous things that I have made, find interesting, etc. The
           <p>“Aristotle said that some people were only fit to be slaves. I do not contradict him. But I reject slavery because I see No men fit to be masters!”</p>
           <footer>— C. S. Lewis</footer>
         </blockquote>
+        <blockquote class="quote-item">
+          <p>“I am, somehow, less interested in the weight and convolutions of Einstein's brain than in the near certainty that people of equal talent have lived and died in cotton fields and sweatshops.”</p>
+          <footer>— <a href="https://www.google.com/search?kgmid=%2Fm%2F06y7d&amp;q=i+am+somehow+less+interested+in+the+weight+and+convolutions+stephen+jay+gould"><strong>Stephen Jay Gould</strong></a></footer>
+        </blockquote>
+        <blockquote class="quote-item">
+          <p>“Diplomacy is the art of telling people to go to hell in such a way that they ask for directions.”</p>
+          <footer>— Churchill</footer>
+        </blockquote>
     </div>
 
     <div id="long-quotes" class="quotes-grid quotes-long-list" hidden>
