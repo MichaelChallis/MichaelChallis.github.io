@@ -63,34 +63,10 @@
   }
 }
 
-/* Default notice */
-
-.notice {
-  @include notice($notice-color);
-}
-
-/* Primary notice */
-
-.notice--primary {
-  @include notice($notice-color);
-}
-
 /* Info notice */
 
 .notice--info {
   @include notice($info-color);
-}
-
-/* Warning notice */
-
-.notice--warning {
-  @include notice($warning-color);
-}
-
-/* Success notice */
-
-.notice--success {
-  @include notice($success-color);
 }
 
 /* Danger notice */
