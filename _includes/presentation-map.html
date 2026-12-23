@@ -1,0 +1,113 @@
+<h2 id="presentation-map">Presentation map</h2>
+<p>Where my coauthors and I have presented our work.</p>
+<div id="map-container" hidden>
+<div id="presentations-map" aria-label="Presentation locations"></div>
+<div class="map-legend">
+  <span class="map-legend-item"><span class="map-legend-swatch" style="background:#2563eb;"></span>Presented by me</span>
+  <span class="map-legend-item"><span class="map-legend-swatch" style="background:#dc2626;"></span>Presented by coauthor</span>
+  <span class="map-legend-item"><span class="map-legend-swatch" style="background:#eab308;"></span>Upcoming</span>
+</div>
+
+</div>
+
+<details>
+  <summary>All presentation locations</summary>
+  <ul id="presentation-list">
+    {% for talk in site.data.presentations %}
+      <li>{{ talk.name | escape }}{% if talk.category == 'coauthor' %} (coauthor){% elsif talk.category == 'upcoming' %} (upcoming){% endif %}</li>
+    {% endfor %}
+  </ul>
+</details>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var categoryColors = {
+      mine: '#2563eb',
+      coauthor: '#dc2626',
+      upcoming: '#eab308'
+    };
+
+    var locations = {{ site.data.presentations | jsonify }};
+    var list = document.getElementById('presentation-list');
+    if (typeof L === 'undefined') {
+      list.parentElement.open = true;
+      return;
+    }
+
+    document.getElementById('map-container').hidden = false;
+    var map = L.map('presentations-map', { scrollWheelZoom: false });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).once('tileerror', function () {
+      list.parentElement.open = true;
+    }).addTo(map);
+
+    var categoryPriority = {
+      mine: 1,
+      coauthor: 2,
+      upcoming: 3
+    };
+
+    function escapeHtml(value) {
+      return value.replace(/[&<>"']/g, function (character) {
+        return {
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        }[character];
+      });
+    }
+
+    function presentationPopupHtml(group) {
+      var orderedPresentations = group.slice().sort(function (a, b) {
+        return (categoryPriority[a.category] || 99) - (categoryPriority[b.category] || 99);
+      });
+      var heading = orderedPresentations.length > 1 ? '<div class="presentation-popup-heading">Same location, distinct presentations</div>' : '';
+      var items = orderedPresentations.map(function (presentation) {
+        var color = categoryColors[presentation.category] || '#2563eb';
+        return '<div class="presentation-popup-item"><span class="presentation-popup-pin" style="background:' + color + ';"></span><span>' + escapeHtml(presentation.name) + '</span></div>';
+      }).join('');
+
+      return '<div class="presentation-popup">' + heading + '<div class="presentation-popup-list">' + items + '</div></div>';
+    }
+
+    var groupedLocations = {};
+    locations.forEach(function (location) {
+      var locationKey = location.lat + ',' + location.lng;
+      if (!groupedLocations[locationKey]) {
+        groupedLocations[locationKey] = [];
+      }
+      groupedLocations[locationKey].push(location);
+    });
+
+    var bounds = L.latLngBounds();
+    Object.keys(groupedLocations).forEach(function (locationKey) {
+      var group = groupedLocations[locationKey].sort(function (a, b) {
+        return (categoryPriority[a.category] || 99) - (categoryPriority[b.category] || 99);
+      });
+      var visiblePresentation = group[0];
+      var pinColor = categoryColors[visiblePresentation.category] || '#2563eb';
+      var pinClass = group.length > 1 ? 'presentation-pin-wrap has-nearby-presentation' : 'presentation-pin-wrap';
+
+      var pinIcon = L.divIcon({
+        className: '',
+        html: '<div class="' + pinClass + '"><div class="presentation-pin" style="background:' + pinColor + ';"></div></div>',
+        iconSize: [24, 32],
+        iconAnchor: [12, 31],
+        popupAnchor: [0, -31]
+      });
+
+      L.marker([visiblePresentation.lat, visiblePresentation.lng], { icon: pinIcon, title: visiblePresentation.name, riseOnHover: true })
+        .addTo(map)
+        .bindPopup(presentationPopupHtml(group));
+      bounds.extend([visiblePresentation.lat, visiblePresentation.lng]);
+    });
+
+    map.fitBounds(bounds, { padding: [40, 40] });
+  });
+</script>

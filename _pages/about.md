@@ -1,18 +1,26 @@
 ---
+layout: academic
 permalink: /
-title: "Home"
-author_profile: true
+title: Home
 redirect_from:
   - /about/
   - /about.html
 ---
 
+<div class="intro" markdown="1">
+<img class="portrait" src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="3000" height="2848">
 
-I am a fourth-year Ph.D. candidate in Economics at the University of Warwick supervised by <a href="https://www.polemarchakis.org/" target="+blank" rel="noopener noreferrer">Herakles Polemarchakis</a>
-and <a href="https://sites.google.com/view/daniel-sgroi/home" target="+blank" rel="noopener noreferrer">Daniel Sgroi</a>. I am mainly interested in learning how people make decisions; I study this with observational data, experiments, and theory.
+# {{ site.author.bio }}
 
-I am a research fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/creta/" target="_blank" rel="noopener noreferrer">Centre for Research in Economic Theory and its Applications (CRETA)</a>, a Junior Fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/about/people/" target="_blank" rel="noopener noreferrer"> Centre for Advantage in the Global Economy (CAGE)</a>, and a member of the <a href="https://warwick.ac.uk/fac/soc/economics/research/research-groups/experimental-behavioural-economics/" target="_blank" rel="noopener noreferrer">Experimental and Behavioural Economics Research Group (EBER)</a>.
+I am a fourth-year Ph.D. candidate in Economics at the University of Warwick supervised by <a href="https://www.polemarchakis.org/" target="_blank" rel="noopener noreferrer">Herakles Polemarchakis</a>
+and <a href="https://sites.google.com/view/daniel-sgroi/home" target="_blank" rel="noopener noreferrer">Daniel Sgroi</a>. I am mainly interested in learning how people make decisions; I study this with observational data, experiments, and theory.
 
-<p>
-  <a class="btn btn--primary" href="/files/Michael_Challis_CV.pdf" target="_blank" rel="noopener noreferrer">Download my CV</a>
-</p>
+I am a research fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/creta/" target="_blank" rel="noopener noreferrer">Centre for Research in Economic Theory and its Applications (CRETA)</a>, a Junior Fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/about/people/" target="_blank" rel="noopener noreferrer">Centre for Advantage in the Global Economy (CAGE)</a>, and a member of the <a href="https://warwick.ac.uk/fac/soc/economics/research/research-groups/experimental-behavioural-economics/" target="_blank" rel="noopener noreferrer">Experimental and Behavioural Economics Research Group (EBER)</a>.
+
+<div class="links">
+  <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+</div>
+</div>
+
+{% include research.html %}
