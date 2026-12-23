@@ -8,7 +8,7 @@
     <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title }} Feed">
     <link rel="stylesheet" href="/assets/css/academic.css">
   </head>
-  <body>
+  <body{% if page.wide %} class="wide"{% endif %}>
     <header>
       <a class="name" href="/">{{ site.author.name }}</a>
       <nav aria-label="Main">

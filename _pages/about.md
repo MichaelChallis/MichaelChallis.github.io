@@ -8,7 +8,14 @@ redirect_from:
 ---
 
 <div class="intro" markdown="1">
-<img class="portrait" src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="3000" height="2848">
+<figure class="profile">
+  <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="3000" height="2848">
+  <figcaption>
+    <a href="mailto:{{ site.author.email }}" title="Open in your email app">{{ site.author.email }}</a>
+    <a href="/files/Michael_Challis_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+    <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+  </figcaption>
+</figure>
 
 # {{ site.author.bio }}
 
@@ -17,11 +24,6 @@ and <a href="https://sites.google.com/view/daniel-sgroi/home" target="_blank" re
 
 I am a research fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/creta/" target="_blank" rel="noopener noreferrer">Centre for Research in Economic Theory and its Applications (CRETA)</a>, a Junior Fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/about/people/" target="_blank" rel="noopener noreferrer">Centre for Advantage in the Global Economy (CAGE)</a>, and a member of the <a href="https://warwick.ac.uk/fac/soc/economics/research/research-groups/experimental-behavioural-economics/" target="_blank" rel="noopener noreferrer">Experimental and Behavioural Economics Research Group (EBER)</a>.
 
-<div class="links">
-  <a class="cv-link" href="/files/Michael_Challis_CV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a>
-  <a href="mailto:{{ site.author.email }}" title="Open in your email app">{{ site.author.email }}</a>
-  <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-</div>
 </div>
 
 {% include research.html %}

@@ -1,0 +1,153 @@
+---
+layout: academic
+title: Academic genealogy
+permalink: /genealogy/
+---
+
+<p>
+  The <a href="https://www.mathgenealogy.org/" target="_blank" rel="noopener">Mathematics Genealogy Project</a>
+  tracks advisor-student relationships in mathematics and related fields, making it possible to trace academic lineages across generations.
+  <a href="https://www.mathgenealogy.org/id.php?id=236370" target="_blank" rel="noopener">Herakles M. Polemarchakis</a> is my supervisor, and through him I have many famous academic ancestors.
+</p>
+<p>
+  Use the links below to explore my academic family tree.
+</p>
+
+<div class="genealogy-rotator" id="genealogy-rotator" aria-live="polite">
+  <img id="genealogy-photo" alt="Portrait" loading="lazy" decoding="async" />
+  <div class="genealogy-rotator-content">
+    <h2 id="genealogy-name"></h2>
+    <p id="genealogy-bio"></p>
+    <div class="genealogy-links">
+      <a id="genealogy-link" target="_blank" rel="noopener">Math Genealogy</a>
+      <a id="wiki-link" target="_blank" rel="noopener">Wikipedia</a>
+    </div>
+  </div>
+</div>
+
+<div class="genealogy-controls" aria-label="Genealogy navigation controls">
+  <button type="button" id="genealogy-prev">← Previous</button>
+  <span id="genealogy-index"></span>
+  <button type="button" id="genealogy-next">Next →</button>
+</div>
+
+<script>
+  (function () {
+    const relatives = [
+      {
+        name: "Kenneth Arrow",
+        genealogy: "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=51175",
+        wiki: "https://en.wikipedia.org/wiki/Kenneth_Arrow",
+        image: "/images/Kenneth Arrow.jpg",
+        bio: "American economist and mathematician, Nobel laureate, known for Arrow's impossibility theorem and foundational work in social choice and general equilibrium."
+      },
+      {
+        name: "Harold Hotelling",
+        genealogy: "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=35422",
+        wiki: "https://en.wikipedia.org/wiki/Harold_Hotelling",
+        image: "/images/Harold Hotelling.jpg",
+        bio: "American mathematical statistician and economist associated with principal components analysis and Hotelling's law."
+      },
+      {
+        name: "Oswald Veblen",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=805",
+        wiki: "https://en.wikipedia.org/wiki/Oswald_Veblen",
+        image: "/images/Oswald Veblen.jpg",
+        bio: "American mathematician who contributed to topology and geometry and helped shape mathematics at Princeton's Institute for Advanced Study."
+      },
+      {
+        name: "Siméon Denis Poisson",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=17865",
+        wiki: "https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson",
+        image: "/images/Siméon Denis Poisson.jpg",
+        bio: "French mathematician and physicist remembered for the Poisson distribution, Poisson brackets, and major work in mechanics."
+      },
+      {
+        name: "Pierre-Simon Laplace",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=108295",
+        wiki: "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace",
+        image: "/images/Pierre-Simon Laplace.jpg",
+        bio: "French scholar whose work in celestial mechanics and probability theory profoundly influenced modern mathematical science."
+      },
+      {
+        name: "Joseph-Louis Lagrange",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=17864",
+        wiki: "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange",
+        image: "/images/Joseph-Louis Lagrange.jpg",
+        bio: "Italian-French mathematician known for variational calculus, analytical mechanics, and Lagrangian methods used throughout physics and economics."
+      },
+      {
+        name: "Leonhard Euler",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=38586",
+        wiki: "https://en.wikipedia.org/wiki/Leonhard_Euler",
+        image: "/images/Leonhard Euler.jpg",
+        bio: "Prolific Swiss mathematician whose foundational contributions span analysis, number theory, mechanics, and modern notation."
+      },
+      {
+        name: "Johann Bernoulli",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=53410",
+        wiki: "https://en.wikipedia.org/wiki/Johann_Bernoulli",
+        image: "/images/Johann Bernoulli.jpg",
+        bio: "Swiss mathematician from the Bernoulli family, recognized for developments in calculus and differential equations."
+      },
+      {
+        name: "Jacob Bernoulli",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=54440",
+        wiki: "https://en.wikipedia.org/wiki/Jacob_Bernoulli",
+        image: "/images/Jacob Bernoulli.jpg",
+        bio: "Swiss mathematician best known for Bernoulli numbers, early probability theory, and the law of large numbers."
+      },
+      {
+        name: "Gottfried Wilhelm Leibniz",
+        genealogy: "https://www.genealogy.math.ndsu.nodak.edu/id.php?id=60985",
+        wiki: "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
+        image: "/images/Gottfried Wilhelm Leibniz.jpg",
+        bio: "German polymath and co-inventor of calculus whose ideas shaped logic, philosophy, and mathematical analysis."
+      },
+      {
+        name: "Georgios Plethon Gemistos",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=131575",
+        wiki: "https://en.wikipedia.org/wiki/Gemistos_Plethon",
+        image: "/images/Georgios Plethon Gemistos.jpg",
+        bio: "Byzantine philosopher of the late medieval period whose revival of Platonism influenced Renaissance scholarship."
+      },
+      {
+        name: "Ibn Sīnā (Avicenna)",
+        genealogy: "https://www.mathgenealogy.org/id.php?id=298616",
+        wiki: "https://en.wikipedia.org/wiki/Avicenna",
+        image: "/images/Ibn Sīnā (Avicenna).jpg",
+        bio: "Persian polymath and physician whose encyclopedic works influenced philosophy, medicine, and scientific thought for centuries."
+      }
+    ];
+
+    const nameEl = document.getElementById("genealogy-name");
+    const bioEl = document.getElementById("genealogy-bio");
+    const photoEl = document.getElementById("genealogy-photo");
+    const genealogyLinkEl = document.getElementById("genealogy-link");
+    const wikiLinkEl = document.getElementById("wiki-link");
+    const indexEl = document.getElementById("genealogy-index");
+    const prevBtn = document.getElementById("genealogy-prev");
+    const nextBtn = document.getElementById("genealogy-next");
+
+    let currentIndex = 0;
+    function renderCard(index) {
+      const person = relatives[index];
+      nameEl.textContent = person.name;
+      bioEl.textContent = person.bio;
+      photoEl.src = person.image;
+      photoEl.alt = `${person.name} portrait`;
+      genealogyLinkEl.href = person.genealogy;
+      wikiLinkEl.href = person.wiki;
+      indexEl.textContent = `${index + 1} / ${relatives.length}`;
+    }
+
+    function showNext(step) {
+      currentIndex = (currentIndex + step + relatives.length) % relatives.length;
+      renderCard(currentIndex);
+    }
+
+    prevBtn.addEventListener("click", () => showNext(-1));
+    nextBtn.addEventListener("click", () => showNext(1));
+    renderCard(currentIndex);
+  })();
+</script>

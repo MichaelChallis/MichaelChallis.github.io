@@ -6,7 +6,10 @@ permalink: /economist-quiz/
 
 <div class="economist-quiz-page">
   <section class="economist-quiz-hero">
-    <p class="economist-quiz-kicker">A highly scientific personality instrument, probably</p>
+    <p>
+      When friends hear me talk about applied microeconomists or development economists,
+      they sometimes ask, “What type of economist would I be?” I made this very silly quiz to find out.
+    </p>
     <p>
       Choose the answer that sounds most like you. When you are done, the quiz will match you with an economist type,
       a famous economist fit, and a short result blurb about your seminar instincts.
