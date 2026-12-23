@@ -62,9 +62,16 @@ ul { padding-left: 1.25rem; }
 li { margin-bottom: .35rem; }
 img { max-width: 100%; height: auto; }
 [id] { scroll-margin-top: 1rem; }
-.intro { display: flow-root; }
+.intro { display: flow-root; container-type: inline-size; }
 .intro h1 { font-size: 1.55rem; margin-bottom: .75rem; }
-.profile { float: right; width: 13rem; margin: .35rem 0 1rem 1.6rem; }
+.profile {
+  float: right;
+  width: min-content;
+  min-width: min(13rem, 100%);
+  max-width: 100%;
+  margin: .35rem 0 1rem 1.6rem;
+}
+.profile img { width: 13rem; margin: auto; }
 .profile figcaption {
   display: flex;
   flex-wrap: wrap;
@@ -72,6 +79,17 @@ img { max-width: 100%; height: auto; }
   gap: .15rem 1rem;
   margin-top: .5rem;
   font-size: .92rem;
+}
+.profile-email { white-space: nowrap; }
+.email-label { display: none; }
+@container (max-width: 31.5rem) {
+  .profile { float: none; margin: 0 auto 1.5rem; }
+  .profile img { width: 10rem; }
+}
+@container (max-width: 17rem) {
+  .profile { width: 100%; }
+  .email-address { display: none; }
+  .email-label { display: inline; }
 }
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
@@ -89,7 +107,13 @@ img { max-width: 100%; height: auto; }
 .genealogy-controls { margin-top: .75rem; }
 blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 2px solid var(--line); }
 .quote-item p:first-child { margin-bottom: .25rem; }
-.quote-long { margin: .75rem 0; }
+.dialogue p {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: .5rem;
+  align-items: baseline;
+}
+.dialogue strong { font-size: .92rem; color: var(--muted); }
 .swim-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 figure { margin: 0; }
 figure img { display: block; width: 100%; }
@@ -121,8 +145,8 @@ dd { margin: 0 0 .8rem; }
   body { padding-top: 1.25rem; font-size: 1rem; }
   header { margin-bottom: 1.5rem; }
   nav { gap: .5rem .85rem; }
-  .profile { float: none; margin: 0 auto 1.5rem; }
-  .profile img { width: 10rem; margin: auto; }
+  .dialogue p { display: block; }
+  .dialogue strong { display: block; }
   .swim-gallery, .genealogy-rotator { grid-template-columns: 1fr; }
   #genealogy-photo { max-width: 7rem; }
 }

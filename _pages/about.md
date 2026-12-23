@@ -11,7 +11,10 @@ redirect_from:
 <figure class="profile">
   <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="3000" height="2848">
   <figcaption>
-    <a href="mailto:{{ site.author.email }}" title="Open in your email app">{{ site.author.email }}</a>
+    <a class="profile-email" href="mailto:{{ site.author.email }}" title="Email {{ site.author.email }}">
+      <span class="email-address">{{ site.author.email }}</span>
+      <span class="email-label">Email</span>
+    </a>
     <a href="/files/Michael_Challis_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
     <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
   </figcaption>
