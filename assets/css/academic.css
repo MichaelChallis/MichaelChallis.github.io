@@ -73,6 +73,7 @@ img { max-width: 100%; height: auto; }
 }
 /* Let the caption size the column, independently of the photo's intrinsic width. */
 .profile-photo {
+  position: relative;
   display: block;
   contain: inline-size;
   aspect-ratio: 1;
@@ -80,9 +81,12 @@ img { max-width: 100%; height: auto; }
   overflow: hidden;
 }
 .profile-photo img {
-  /* Center the portrait without stretching the original photo. */
-  transform-origin: 48% 24%;
-  transform: scale(1.9);
+  /* Match the original crop without scaling a transformed layer. */
+  position: absolute;
+  width: 190%;
+  max-width: none;
+  left: -43.2%;
+  top: -25.59%;
 }
 .profile figcaption {
   display: flex;
