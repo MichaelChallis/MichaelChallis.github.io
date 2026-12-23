@@ -76,12 +76,13 @@ img { max-width: 100%; height: auto; }
   display: block;
   contain: inline-size;
   aspect-ratio: 1;
+  border-radius: 50%;
   overflow: hidden;
 }
 .profile-photo img {
   /* Center the portrait without stretching the original photo. */
-  transform-origin: 50% 25%;
-  transform: scale(2.3);
+  transform-origin: 48% 24%;
+  transform: scale(1.9);
 }
 .profile figcaption {
   display: flex;
