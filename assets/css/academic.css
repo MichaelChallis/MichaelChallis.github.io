@@ -67,27 +67,31 @@ img { max-width: 100%; height: auto; }
 .profile {
   float: right;
   width: min-content;
-  min-width: min(13rem, 100%);
+  min-width: min(13.75rem, 100%);
   max-width: 100%;
   margin: .35rem 0 1rem 1.6rem;
 }
-.profile img { width: 13rem; margin: auto; }
+/* Let the caption size the column, independently of the photo's intrinsic width. */
+.profile img { contain: inline-size; }
 .profile figcaption {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: .15rem 1rem;
   margin-top: .5rem;
-  font-size: .92rem;
+  font-size: .875rem;
 }
-.profile-email { white-space: nowrap; }
+.profile-email { position: relative; white-space: nowrap; overflow: hidden; }
+.email-address { display: inline-block; padding-inline: .5rem; }
 .email-label { display: none; }
+.profile-email.compact .email-address { visibility: hidden; }
+.profile-email.compact .email-label { display: block; position: absolute; inset: 0; text-align: center; }
 @container (max-width: 31.5rem) {
   .profile { float: none; margin: 0 auto 1.5rem; }
-  .profile img { width: 10rem; }
 }
 @container (max-width: 17rem) {
-  .profile { width: 100%; }
+  .profile { min-width: min(11rem, 100%); }
+  .profile-email { flex-basis: 100%; text-align: center; }
   .email-address { display: none; }
   .email-label { display: inline; }
 }
@@ -109,7 +113,7 @@ blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 2px solid var(--li
 .quote-item p:first-child { margin-bottom: .25rem; }
 .dialogue p {
   display: grid;
-  grid-template-columns: 5rem 1fr;
+  grid-template-columns: 1rem 1fr;
   gap: .5rem;
   align-items: baseline;
 }
@@ -145,8 +149,6 @@ dd { margin: 0 0 .8rem; }
   body { padding-top: 1.25rem; font-size: 1rem; }
   header { margin-bottom: 1.5rem; }
   nav { gap: .5rem .85rem; }
-  .dialogue p { display: block; }
-  .dialogue strong { display: block; }
   .swim-gallery, .genealogy-rotator { grid-template-columns: 1fr; }
   #genealogy-photo { max-width: 7rem; }
 }
