@@ -13,7 +13,9 @@
       <a class="name" href="/">{{ site.author.name }}</a>
       <nav aria-label="Main">
         {% for item in site.data.navigation.main %}
-          <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          <a href="{{ item.url }}"
+             {% if item.new_tab %}target="_blank" rel="noopener noreferrer"{% endif %}
+             {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
     </header>

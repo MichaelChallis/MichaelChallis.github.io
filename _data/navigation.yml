@@ -7,3 +7,4 @@ main:
     url: /fun/
   - title: "CV"
     url: /files/Michael_Challis_CV.pdf
+    new_tab: true
