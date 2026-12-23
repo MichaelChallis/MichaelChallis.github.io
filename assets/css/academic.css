@@ -80,7 +80,7 @@ img { max-width: 100%; height: auto; }
 }
 .profile-photo img {
   /* Center the portrait without stretching the original photo. */
-  transform-origin: 45% 30%;
+  transform-origin: 48% 19%;
   transform: scale(1.8);
 }
 .profile figcaption {
