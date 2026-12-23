@@ -1,23 +1,27 @@
-<h2 id="presentation-map">Presentation map</h2>
+---
+layout: academic
+title: Presentation map
+permalink: /presentation-map/
+wide: true
+---
+
 <p>Where my coauthors and I have presented our work.</p>
+
 <div id="map-container" hidden>
-<div id="presentations-map" aria-label="Presentation locations"></div>
-<div class="map-legend">
-  <span class="map-legend-item"><span class="map-legend-swatch" style="background:#2563eb;"></span>Presented by me</span>
-  <span class="map-legend-item"><span class="map-legend-swatch" style="background:#dc2626;"></span>Presented by coauthor</span>
-  <span class="map-legend-item"><span class="map-legend-swatch" style="background:#eab308;"></span>Upcoming</span>
+  <div id="presentations-map" role="region" aria-label="Presentation locations"></div>
+  <div class="map-legend">
+    <span><span class="map-legend-swatch" style="background:#2563eb;"></span>Presented by me</span>
+    <span><span class="map-legend-swatch" style="background:#dc2626;"></span>Presented by a coauthor</span>
+    <span><span class="map-legend-swatch" style="background:#eab308;"></span>Upcoming</span>
+  </div>
 </div>
 
-</div>
-
-<details>
-  <summary>All presentation locations</summary>
-  <ul id="presentation-list">
-    {% for talk in site.data.presentations %}
-      <li>{{ talk.name | escape }}{% if talk.category == 'coauthor' %} (coauthor){% elsif talk.category == 'upcoming' %} (upcoming){% endif %}</li>
-    {% endfor %}
-  </ul>
-</details>
+<!-- Keep the locations readable if Leaflet or the map tiles are unavailable. -->
+<ul id="presentation-list">
+  {% for talk in site.data.presentations %}
+    <li>{{ talk.name | escape }}{% if talk.category == 'coauthor' %} (coauthor){% elsif talk.category == 'upcoming' %} (upcoming){% endif %}</li>
+  {% endfor %}
+</ul>
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
@@ -30,19 +34,17 @@
     };
 
     var locations = {{ site.data.presentations | jsonify }};
-    var list = document.getElementById('presentation-list');
-    if (typeof L === 'undefined') {
-      list.parentElement.open = true;
-      return;
-    }
+    if (typeof L === 'undefined') return;
 
+    var list = document.getElementById('presentation-list');
+    list.hidden = true;
     document.getElementById('map-container').hidden = false;
-    var map = L.map('presentations-map', { scrollWheelZoom: false });
+    var map = L.map('presentations-map', { scrollWheelZoom: false, zoomSnap: 0.25 });
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).once('tileerror', function () {
-      list.parentElement.open = true;
+      list.hidden = false;
     }).addTo(map);
 
     var categoryPriority = {

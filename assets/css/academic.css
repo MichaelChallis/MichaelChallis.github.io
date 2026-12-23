@@ -34,8 +34,8 @@ a { text-decoration: none; }
 a:hover, button:hover, summary:hover, [aria-current] { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 button { font: inherit; padding: 0; background: none; border: none; }
-header, nav, .links, .genealogy-links, .genealogy-controls,
-.sue-challis-links, .quotes-controls, .economist-share-actions, .map-legend {
+header, nav, .genealogy-links, .genealogy-controls,
+.sue-challis-links, .economist-share-actions, .map-legend {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -50,12 +50,12 @@ header {
 .name { color: inherit; font-size: 1.55rem; }
 h1, h2, h3 { font-weight: normal; line-height: 1.25; }
 h1 { font-size: 1.9rem; margin: 0 0 1rem; }
-h2, .fun-panel {
+h2 {
+  font-size: 1.55rem;
   margin: 2rem 0 .9rem;
   padding-top: 1rem;
   border-top: 1px solid var(--line);
 }
-h2 { font-size: 1.55rem; }
 h3 { font-size: 1.22rem; margin: 1.4rem 0 .6rem; }
 p { margin: 0 0 .85rem; }
 ul { padding-left: 1.25rem; }
@@ -63,12 +63,15 @@ li { margin-bottom: .35rem; }
 img { max-width: 100%; height: auto; }
 [id] { scroll-margin-top: 1rem; }
 .intro { display: flow-root; }
-.portrait { float: right; width: 27%; margin: .35rem 0 .8rem 1.6rem; }
 .intro h1 { font-size: 1.55rem; margin-bottom: .75rem; }
-.cv-link {
-  border: 1px solid currentColor;
-  padding: .3rem .8rem;
-  font-weight: bold;
+.profile { float: right; width: 13rem; margin: .35rem 0 1rem 1.6rem; }
+.profile figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .15rem 1rem;
+  margin-top: .5rem;
+  font-size: .92rem;
 }
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
@@ -78,15 +81,20 @@ img { max-width: 100%; height: auto; }
   font-size: .96rem;
 }
 .papers ul { margin: .35rem 0; }
-.fun-panel > h2 { border: none; padding: 0; margin-top: 0; }
+.miscellany li { margin-bottom: .8rem; }
+.miscellany li::marker { color: var(--muted); }
+.miscellany li:target a { text-decoration: underline; }
 .genealogy-rotator { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; }
-.genealogy-rotator h3 { margin-top: 0; }
+.genealogy-rotator h2 { margin-top: 0; padding: 0; border: none; }
 .genealogy-controls { margin-top: .75rem; }
 blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 2px solid var(--line); }
+.quote-item p:first-child { margin-bottom: .25rem; }
+.quote-long { margin: .75rem 0; }
 .swim-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 figure { margin: 0; }
 figure img { display: block; width: 100%; }
-#presentations-map { height: min(60vh, 26rem); }
+.wide { max-width: 80rem; }
+#presentations-map { height: clamp(20rem, 70vh, 56rem); }
 .map-legend { margin: .6rem 0; }
 .map-legend-swatch, .presentation-popup-pin {
   display: inline-block;
@@ -113,7 +121,8 @@ dd { margin: 0 0 .8rem; }
   body { padding-top: 1.25rem; font-size: 1rem; }
   header { margin-bottom: 1.5rem; }
   nav { gap: .5rem .85rem; }
-  .portrait { width: 32%; margin-left: 1rem; }
+  .profile { float: none; margin: 0 auto 1.5rem; }
+  .profile img { width: 10rem; margin: auto; }
   .swim-gallery, .genealogy-rotator { grid-template-columns: 1fr; }
   #genealogy-photo { max-width: 7rem; }
 }
