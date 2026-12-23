@@ -65,6 +65,11 @@ img { max-width: 100%; height: auto; }
 .intro { display: flow-root; }
 .portrait { float: right; width: 27%; margin: .35rem 0 .8rem 1.6rem; }
 .intro h1 { font-size: 1.55rem; margin-bottom: .75rem; }
+.cv-link {
+  border: 1px solid currentColor;
+  padding: .3rem .8rem;
+  font-weight: bold;
+}
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
 .papers h3 { margin: 0 0 .2rem; font-size: 1.13rem; font-weight: bold; }

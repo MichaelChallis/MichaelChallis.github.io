@@ -18,8 +18,9 @@ and <a href="https://sites.google.com/view/daniel-sgroi/home" target="_blank" re
 I am a research fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/creta/" target="_blank" rel="noopener noreferrer">Centre for Research in Economic Theory and its Applications (CRETA)</a>, a Junior Fellow at the <a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/about/people/" target="_blank" rel="noopener noreferrer">Centre for Advantage in the Global Economy (CAGE)</a>, and a member of the <a href="https://warwick.ac.uk/fac/soc/economics/research/research-groups/experimental-behavioural-economics/" target="_blank" rel="noopener noreferrer">Experimental and Behavioural Economics Research Group (EBER)</a>.
 
 <div class="links">
-  <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-  <a href="{{ site.author.googlescholar }}">Google Scholar</a>
+  <a class="cv-link" href="/files/Michael_Challis_CV.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a>
+  <a href="mailto:{{ site.author.email }}" title="Open in your email app">{{ site.author.email }}</a>
+  <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
 </div>
 </div>
 
