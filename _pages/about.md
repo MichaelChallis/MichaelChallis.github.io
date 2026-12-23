@@ -10,7 +10,7 @@ redirect_from:
 <div class="intro" markdown="1">
 <figure class="profile">
   <span class="profile-photo">
-    <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="1163" height="1321">
+    <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="1121" height="1328">
   </span>
   <figcaption>
     <a class="profile-email" href="mailto:{{ site.author.email }}" title="Email {{ site.author.email }}">
