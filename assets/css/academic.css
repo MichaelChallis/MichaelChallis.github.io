@@ -48,7 +48,7 @@ header {
   margin-bottom: 2rem;
 }
 .name { color: inherit; font-size: 1.55rem; }
-h1, h2, h3 { font-weight: normal; line-height: 1.25; }
+h1, h2, h3 { font-weight: normal; line-height: 1.25; text-wrap: balance; }
 h1 { font-size: 1.9rem; margin: 0 0 1rem; }
 h2 {
   font-size: 1.55rem;
