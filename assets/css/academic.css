@@ -72,7 +72,17 @@ img { max-width: 100%; height: auto; }
   margin: .35rem 0 1rem 1.6rem;
 }
 /* Let the caption size the column, independently of the photo's intrinsic width. */
-.profile img { contain: inline-size; }
+.profile-photo {
+  display: block;
+  contain: inline-size;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+.profile-photo img {
+  /* Center the portrait without stretching the original photo. */
+  transform-origin: 45% 30%;
+  transform: scale(1.8);
+}
 .profile figcaption {
   display: flex;
   flex-wrap: wrap;

@@ -9,7 +9,9 @@ redirect_from:
 
 <div class="intro" markdown="1">
 <figure class="profile">
-  <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="3000" height="2848">
+  <span class="profile-photo">
+    <img src="/images/{{ site.author.avatar }}" alt="{{ site.author.name }}" width="1163" height="1321">
+  </span>
   <figcaption>
     <a class="profile-email" href="mailto:{{ site.author.email }}" title="Email {{ site.author.email }}">
       <span class="email-address">{{ site.author.email }}</span>
