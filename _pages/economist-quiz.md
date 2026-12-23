@@ -147,8 +147,8 @@ permalink: /economist-quiz/
           { label: "F", text: "Another job?!? Who else will pay me to solve puzzles?", scores: { theory: 3 } },
           { label: "G", text: "A mergers-and-acquisitions lawyer", scores: { io: 3 } },
           { label: "H", text: "A central banker", scores: { macro: 3 } },
-          { label: "I", text: "Psychological counselor", scores: { behavioral: 3 } },
-          { label: "J", text: "Quantitative researcher", scores: { econometrics: 3 } }
+          { label: "I", text: "A psychological counselor", scores: { behavioral: 3 } },
+          { label: "J", text: "A quantitative researcher", scores: { econometrics: 3 } }
         ]
       },
       {
@@ -307,9 +307,9 @@ permalink: /economist-quiz/
           <div class="economist-share" aria-label="Share your quiz result">
             <p class="economist-share-title">Share your result</p>
             <div class="economist-share-actions">
-              <a class="btn economist-share-link" href="https://twitter.com/intent/tweet?text=${encodedShareText}&url=${encodedShareUrl}" target="_blank" rel="noopener">Post on X</a>
-              <a class="btn economist-share-link" href="https://www.facebook.com/sharer/sharer.php?u=${encodedShareUrl}" target="_blank" rel="noopener">Facebook</a>
-              <a class="btn economist-share-link" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodedShareUrl}" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn economist-share-link" href="https://twitter.com/intent/tweet?text=${encodedShareText}&url=${encodedShareUrl}" target="_blank" rel="noopener noreferrer">Share on X</a>
+              <a class="btn economist-share-link" href="https://www.facebook.com/sharer/sharer.php?u=${encodedShareUrl}" target="_blank" rel="noopener noreferrer">Share on Facebook</a>
+              <a class="btn economist-share-link" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodedShareUrl}" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
             </div>
           </div>
           <button type="button" class="btn btn--primary economist-retake">Retake quiz</button>

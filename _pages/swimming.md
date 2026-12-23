@@ -6,17 +6,23 @@ permalink: /swimming/
 
 Before starting my PhD at Warwick, I was a Division I swimmer at Penn State University. Pictured below are my teammates and me at the **2021 Big Ten Swimming & Diving Championships**.
 
-![Penn State team at the 2021 BIG 10 Championships](/images/Swimming_Pictures/Team_Picture.jpg)
+![Penn State team at the 2021 Big Ten Swimming & Diving Championships](/images/Swimming_Pictures/Team_Picture.jpg)
 
-## Career highlights
+## Career Highlights
 
-- Athletic swimming-related awards:
-  - Pennsylvania State University, Varsity Swimmer
-  - Scholastic All-American
-  - Junior National All-American
-  - NISCA All-American
-  - Junior Nationals Medalist
-- Academic swimming-related awards: Robert Krimmel Academic Achievement Award, Big Ten Distinguished Scholar, Nittany All-Academic Team.
+### Athletic Honors
+
+- Varsity Swimmer, Pennsylvania State University
+- Scholastic All-American
+- Junior National All-American
+- NISCA All-American
+- Junior Nationals Medalist
+
+### Academic Honors
+
+- Robert Krimmel Academic Achievement Award
+- Big Ten Distinguished Scholar
+- Nittany All-Academic Team
 
 <div class="swim-gallery">
   <figure>
