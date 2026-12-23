@@ -6,7 +6,7 @@
     {% include seo.html %}
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
     <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title }} Feed">
-    <link rel="stylesheet" href="/assets/css/academic.css">
+    <link rel="stylesheet" href="/assets/css/academic.css?v={{ site.time | date: '%s' }}">
   </head>
   <body{% if page.wide %} class="wide"{% endif %}>
     <header>

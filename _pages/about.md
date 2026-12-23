@@ -20,6 +20,19 @@ redirect_from:
   </figcaption>
 </figure>
 
+<script>
+  // Keep measuring the address even when a large font requires the shorter label.
+  if ('ResizeObserver' in window) {
+    const email = document.querySelector('.profile-email');
+    const address = email.querySelector('.email-address');
+    const observer = new ResizeObserver(() => {
+      email.classList.toggle('compact', address.offsetWidth > email.clientWidth);
+    });
+    observer.observe(email);
+    observer.observe(address);
+  }
+</script>
+
 # {{ site.author.bio }}
 
 I am a fourth-year Ph.D. candidate in Economics at the University of Warwick supervised by <a href="https://www.polemarchakis.org/" target="_blank" rel="noopener noreferrer">Herakles Polemarchakis</a>
